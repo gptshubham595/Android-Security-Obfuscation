@@ -1,0 +1,55 @@
+package v;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+
+/* compiled from: r8-map-id-06835595e8493797b19f5e7fc1cdad62c901b381340f7035be79fc40c3b78224 */
+/* loaded from: classes.dex */
+final class d2 extends g4 implements Parcelable {
+
+    /* renamed from: o, reason: collision with root package name */
+    public static final b f5185o = new b(null);
+    public static final Parcelable.Creator<d2> CREATOR = new a();
+
+    /* compiled from: r8-map-id-06835595e8493797b19f5e7fc1cdad62c901b381340f7035be79fc40c3b78224 */
+    public static final class a implements Parcelable.Creator {
+        a() {
+        }
+
+        @Override // android.os.Parcelable.Creator
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public d2 createFromParcel(Parcel parcel) {
+            return new d2(parcel.readInt());
+        }
+
+        @Override // android.os.Parcelable.Creator
+        /* renamed from: b, reason: merged with bridge method [inline-methods] */
+        public d2[] newArray(int i5) {
+            return new d2[i5];
+        }
+    }
+
+    /* compiled from: r8-map-id-06835595e8493797b19f5e7fc1cdad62c901b381340f7035be79fc40c3b78224 */
+    public static final class b {
+        public /* synthetic */ b(v3.h hVar) {
+            this();
+        }
+
+        private b() {
+        }
+    }
+
+    public d2(int i5) {
+        super(i5);
+    }
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i5) {
+        parcel.writeInt(d());
+    }
+}

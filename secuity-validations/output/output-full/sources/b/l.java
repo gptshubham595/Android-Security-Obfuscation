@@ -1,0 +1,26 @@
+package b;
+
+import android.os.Build;
+import android.view.View;
+import android.view.Window;
+import h2.r0;
+import h2.s0;
+import h2.u0;
+import h2.v0;
+
+/* compiled from: r8-map-id-8c6739b9f0d915c39f5665c9941e38b5cc704708599ad762dc3cd08b3eca9433 */
+/* loaded from: classes.dex */
+public final class l extends r3.a {
+    @Override // r3.a
+    public void K(x xVar, x xVar2, Window window, View view, boolean z4, boolean z5) {
+        p3.g.e(xVar, "statusBarStyle");
+        p3.g.e(xVar2, "navigationBarStyle");
+        p3.g.e(window, "window");
+        p3.g.e(view, "view");
+        a.a.I(window);
+        window.setStatusBarColor(z4 ? xVar.f295b : xVar.f294a);
+        window.setNavigationBarColor(xVar2.f295b);
+        int i4 = Build.VERSION.SDK_INT;
+        (i4 >= 35 ? new v0(window) : i4 >= 30 ? new u0(window) : i4 >= 26 ? new s0(window) : new r0(window)).G(!z4);
+    }
+}
